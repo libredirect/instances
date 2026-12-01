@@ -368,7 +368,6 @@
       "https://search.privacyredirect.com",
       "https://search.rhscz.eu",
       "https://search.rowie.at",
-      "https://search.seddens.net",
       "https://search.serpensin.com",
       "https://search.spiralab.org",
       "https://search.undertale.uk",
@@ -411,7 +410,8 @@
       "https://sx.xo.st",
       "https://www.gruble.de",
       "https://www.isci.si",
-      "https://xka.cz"
+      "https://xka.cz",
+      "https://auth.seddens.net/?rd=https://search.seddens.net"
     ],
     "tor": [
       "http://kantanrucloofzrfn7vqlsxbhipkqv55qygn4oxogbnjpfex54bw4gad.onion",
@@ -642,30 +642,31 @@
   },
   "privateBin": {
     "clearnet": [
-      "https://paste.utilibre.org",
-      "https://paste.encrypt.co.il",
-      "https://privatebin.cc",
-      "https://paste.plus",
-      "https://lukisko.eu/privbin",
-      "https://privatebin.oxidizer.de",
-      "https://privatebin.qualityaustria.com",
-      "https://paste.tuxcloud.net",
-      "https://privatebin.unige.ch",
-      "https://enjoys.rocks",
-      "https://paste.webevolutions.ch",
-      "https://bonus01.hwb0307.com",
-      "https://zbin.io",
-      "https://privatebin.lol",
-      "https://secure.4it.com.au",
       "https://anonpaste.org",
-      "https://paste.skynetcloud.site",
-      "https://privatebin.net",
       "https://p.bittenbyt.es",
-      "https://paste.ononoki.org",
-      "https://encryp.ch/note",
+      "https://paste.helkor.eu",
       "https://paste.coalserver.de",
+      "https://privatebin.lol",
+      "https://bonus01.hwb0307.com",
+      "https://paste.ononoki.org",
+      "https://0bin.ch",
+      "https://paste.encrypt.co.il",
+      "https://privatebin.qualityaustria.com",
+      "https://privatebin.unige.ch",
+      "https://encryp.ch/note",
+      "https://zbin.io",
+      "https://privatebin.cc",
       "https://privatebin.wildberries.ru",
-      "https://paste.helkor.eu"
+      "https://lukisko.eu/privbin",
+      "https://paste.webevolutions.ch",
+      "https://paste.tuxcloud.net",
+      "https://paste.skynetcloud.site",
+      "https://privatebin.oxidizer.de",
+      "https://enjoys.rocks",
+      "https://secure.4it.com.au",
+      "https://paste.utilibre.org",
+      "https://paste.plus",
+      "https://privatebin.net"
     ],
     "tor": [],
     "i2p": [],
@@ -1011,7 +1012,8 @@
   "vixipy": {
     "clearnet": [
       "https://vx.maid.zone",
-      "https://vx2.maid.zone"
+      "https://vx2.maid.zone",
+      "https://vixipy.kogasa.tatar"
     ],
     "tor": [
       "http://vx.maidzonekwrk4xbbmynqnprq2lu7picruncfscfwmyzbmec6naurhyqd.onion"
