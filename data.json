@@ -450,7 +450,8 @@
       "https://search.coffeelover.uk",
       "https://degoo.gl",
       "https://degoog.gl",
-      "https://search2.drinker.beer"
+      "https://search2.drinker.beer",
+      "https://search.puffes.xyz"
     ],
     "tor": [],
     "i2p": [],
@@ -642,31 +643,29 @@
   },
   "privateBin": {
     "clearnet": [
-      "https://paste.tuxcloud.net",
-      "https://privatebin.qualityaustria.com",
+      "https://paste.encrypt.co.il",
+      "https://paste.utilibre.org",
       "https://paste.ononoki.org",
-      "https://privatebin.net",
-      "https://privatebin.unige.ch",
-      "https://paste.skynetcloud.site",
       "https://privatebin.oxidizer.de",
+      "https://paste.helkor.eu",
+      "https://paste.plus",
+      "https://privatebin.lol",
       "https://0bin.ch",
       "https://privatebin.wildberries.ru",
-      "https://privatebin.cc",
-      "https://paste.utilibre.org",
-      "https://p.bittenbyt.es",
-      "https://paste.helkor.eu",
-      "https://privatebin.lol",
-      "https://paste.coalserver.de",
-      "https://zbin.io",
-      "https://encryp.ch/note",
-      "https://anonpaste.org",
-      "https://paste.encrypt.co.il",
-      "https://lukisko.eu/privbin",
-      "https://secure.4it.com.au",
-      "https://bonus01.hwb0307.com",
+      "https://privatebin.unige.ch",
       "https://paste.webevolutions.ch",
-      "https://paste.plus",
-      "https://enjoys.rocks"
+      "https://anonpaste.org",
+      "https://privatebin.net",
+      "https://secure.4it.com.au",
+      "https://paste.coalserver.de",
+      "https://bonus01.hwb0307.com",
+      "https://privatebin.qualityaustria.com",
+      "https://paste.tuxcloud.net",
+      "https://enjoys.rocks",
+      "https://encryp.ch/note",
+      "https://zbin.io",
+      "https://lukisko.eu/privbin",
+      "https://p.bittenbyt.es"
     ],
     "tor": [],
     "i2p": [],
@@ -1037,7 +1036,8 @@
     "clearnet": [
       "https://tenor.fsky.io",
       "https://tenor.nadeko.net",
-      "https://mezzo.libre.tw"
+      "https://mezzo.libre.tw",
+      "https://mezzo.notbig.business"
     ],
     "tor": [
       "http://tenorxfrvzsgjde6k3f64jen7fqr5mouk7qr7c3tptab5b5ohnwpniyd.onion"
