@@ -208,6 +208,7 @@
       "https://redlib.thepixora.com",
       "https://redlib.hbubli.cc",
       "https://redlib.utilibre.org",
+      "https://reddit.jeremyh.xyz",
       "https://redlib.zanity.net"
     ],
     "tor": [
@@ -644,27 +645,27 @@
   "privateBin": {
     "clearnet": [
       "https://paste.encrypt.co.il",
-      "https://paste.utilibre.org",
-      "https://paste.ononoki.org",
-      "https://privatebin.oxidizer.de",
-      "https://paste.helkor.eu",
-      "https://paste.plus",
-      "https://privatebin.lol",
-      "https://0bin.ch",
-      "https://privatebin.wildberries.ru",
-      "https://privatebin.unige.ch",
-      "https://paste.webevolutions.ch",
-      "https://anonpaste.org",
       "https://privatebin.net",
-      "https://secure.4it.com.au",
-      "https://paste.coalserver.de",
+      "https://paste.webevolutions.ch",
       "https://bonus01.hwb0307.com",
-      "https://privatebin.qualityaustria.com",
+      "https://paste.helkor.eu",
+      "https://zbin.io",
+      "https://paste.utilibre.org",
+      "https://privatebin.lol",
+      "https://paste.ononoki.org",
+      "https://lukisko.eu/privbin",
+      "https://privatebin.wildberries.ru",
+      "https://privatebin.oxidizer.de",
+      "https://paste.coalserver.de",
       "https://paste.tuxcloud.net",
       "https://enjoys.rocks",
       "https://encryp.ch/note",
-      "https://zbin.io",
-      "https://lukisko.eu/privbin",
+      "https://paste.plus",
+      "https://secure.4it.com.au",
+      "https://anonpaste.org",
+      "https://0bin.ch",
+      "https://privatebin.unige.ch",
+      "https://privatebin.qualityaustria.com",
       "https://p.bittenbyt.es"
     ],
     "tor": [],
@@ -1033,15 +1034,8 @@
     "loki": []
   },
   "mezzo": {
-    "clearnet": [
-      "https://tenor.fsky.io",
-      "https://tenor.nadeko.net",
-      "https://mezzo.libre.tw",
-      "https://mezzo.notbig.business"
-    ],
-    "tor": [
-      "http://tenorxfrvzsgjde6k3f64jen7fqr5mouk7qr7c3tptab5b5ohnwpniyd.onion"
-    ],
+    "clearnet": [],
+    "tor": [],
     "i2p": [],
     "loki": []
   },
