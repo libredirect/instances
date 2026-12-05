@@ -368,6 +368,7 @@
       "https://search.privacyredirect.com",
       "https://search.rhscz.eu",
       "https://search.rowie.at",
+      "https://search.seddens.net",
       "https://search.serpensin.com",
       "https://search.spiralab.org",
       "https://search.undertale.uk",
@@ -411,8 +412,7 @@
       "https://sx.xo.st",
       "https://www.gruble.de",
       "https://www.isci.si",
-      "https://xka.cz",
-      "https://auth.seddens.net/?rd=https://search.seddens.net"
+      "https://xka.cz"
     ],
     "tor": [
       "http://kantanrucloofzrfn7vqlsxbhipkqv55qygn4oxogbnjpfex54bw4gad.onion",
@@ -644,29 +644,30 @@
   },
   "privateBin": {
     "clearnet": [
-      "https://paste.encrypt.co.il",
-      "https://privatebin.net",
-      "https://paste.webevolutions.ch",
-      "https://bonus01.hwb0307.com",
-      "https://paste.helkor.eu",
-      "https://zbin.io",
-      "https://paste.utilibre.org",
       "https://privatebin.lol",
-      "https://paste.ononoki.org",
-      "https://lukisko.eu/privbin",
-      "https://privatebin.wildberries.ru",
-      "https://privatebin.oxidizer.de",
-      "https://paste.coalserver.de",
+      "https://bonus01.hwb0307.com",
       "https://paste.tuxcloud.net",
-      "https://enjoys.rocks",
       "https://encryp.ch/note",
-      "https://paste.plus",
-      "https://secure.4it.com.au",
       "https://anonpaste.org",
-      "https://0bin.ch",
       "https://privatebin.unige.ch",
+      "https://secure.4it.com.au",
+      "https://zbin.io",
+      "https://0bin.ch",
+      "https://privatebin.oxidizer.de",
+      "https://paste.utilibre.org",
+      "https://paste.skynetcloud.site",
+      "https://paste.ononoki.org",
       "https://privatebin.qualityaustria.com",
-      "https://p.bittenbyt.es"
+      "https://enjoys.rocks",
+      "https://paste.encrypt.co.il",
+      "https://paste.helkor.eu",
+      "https://lukisko.eu/privbin",
+      "https://paste.webevolutions.ch",
+      "https://paste.coalserver.de",
+      "https://privatebin.wildberries.ru",
+      "https://privatebin.net",
+      "https://p.bittenbyt.es",
+      "https://paste.plus"
     ],
     "tor": [],
     "i2p": [],
@@ -1034,8 +1035,15 @@
     "loki": []
   },
   "mezzo": {
-    "clearnet": [],
-    "tor": [],
+    "clearnet": [
+      "https://tenor.fsky.io",
+      "https://tenor.nadeko.net",
+      "https://mezzo.libre.tw",
+      "https://mezzo.notbig.business"
+    ],
+    "tor": [
+      "http://tenorxfrvzsgjde6k3f64jen7fqr5mouk7qr7c3tptab5b5ohnwpniyd.onion"
+    ],
     "i2p": [],
     "loki": []
   },
