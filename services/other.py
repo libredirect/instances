@@ -371,15 +371,18 @@ def privateBin(mightyList):
 def skunkyArt(mightyList):
     try:
         r = get(
-            'https://git.macaw.me/skunky/SkunkyArt/raw/branch/master/instances.json')
+            'https://raw.githubusercontent.com/krz-labs/skunky-art/main/instances.json')
         rJson: dict = r.json()
         clearnet = []
+        tor = []
         for item in rJson['instances']:
             if 'clearnet' in item['urls']:
                 clearnet.append(item['urls']['clearnet'])
+            if 'tor' in item['urls']:
+                tor.append(item['urls']['tor'])
         mightyList['skunkyArt'] = {
             "clearnet": clearnet,
-            "tor": [],
+            "tor": tor,
             "i2p": [],
             "loki": []
         }
