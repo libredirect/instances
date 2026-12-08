@@ -202,14 +202,14 @@
     "clearnet": [
       "https://safereddit.com",
       "https://redlib.catsarch.com",
+      "https://redlib.r4fo.com",
       "https://redlib.cow.rip",
       "https://redlib.nadeko.net",
       "https://redlib.reallyaweso.me",
       "https://redlib.thepixora.com",
       "https://redlib.hbubli.cc",
       "https://redlib.utilibre.org",
-      "https://reddit.jeremyh.xyz",
-      "https://redlib.zanity.net"
+      "https://reddit.jeremyh.xyz"
     ],
     "tor": [
       "http://red.lpoaj7z2zkajuhgnlltpeqh3zyq7wk2iyeggqaduhgxhyajtdt2j7wad.onion"
@@ -367,9 +367,7 @@
       "https://search.privacyredirect.com",
       "https://search.rhscz.eu",
       "https://search.rowie.at",
-      "https://search.seddens.net",
       "https://search.serpensin.com",
-      "https://search.spiralab.org",
       "https://search.undertale.uk",
       "https://search.unredacted.org",
       "https://search.utilibre.org",
@@ -384,6 +382,7 @@
       "https://searx.oloke.xyz",
       "https://searx.ononoki.org",
       "https://searx.party",
+      "https://searx.rajimayur.me",
       "https://searx.redgarden.cv",
       "https://searx.rhscz.eu",
       "https://searx.ro",
@@ -411,7 +410,8 @@
       "https://sx.xo.st",
       "https://www.gruble.de",
       "https://www.isci.si",
-      "https://xka.cz"
+      "https://xka.cz",
+      "https://auth.seddens.net/?rd=https://search.seddens.net"
     ],
     "tor": [
       "http://kantanrucloofzrfn7vqlsxbhipkqv55qygn4oxogbnjpfex54bw4gad.onion",
@@ -643,29 +643,27 @@
   },
   "privateBin": {
     "clearnet": [
-      "https://privatebin.wildberries.ru",
-      "https://privatebin.qualityaustria.com",
       "https://enjoys.rocks",
+      "https://encryp.ch/note",
+      "https://lukisko.eu/privbin",
+      "https://0bin.ch",
+      "https://bonus01.hwb0307.com",
+      "https://paste.webevolutions.ch",
+      "https://privatebin.oxidizer.de",
+      "https://anonpaste.org",
+      "https://paste.encrypt.co.il",
+      "https://secure.4it.com.au",
+      "https://paste.utilibre.org",
+      "https://privatebin.wildberries.ru",
+      "https://privatebin.unige.ch",
       "https://paste.coalserver.de",
       "https://paste.ononoki.org",
-      "https://bonus01.hwb0307.com",
-      "https://paste.skynetcloud.site",
-      "https://paste.encrypt.co.il",
-      "https://paste.tuxcloud.net",
       "https://privatebin.net",
-      "https://paste.webevolutions.ch",
-      "https://privatebin.unige.ch",
-      "https://lukisko.eu/privbin",
-      "https://encryp.ch/note",
       "https://paste.helkor.eu",
-      "https://paste.utilibre.org",
-      "https://secure.4it.com.au",
-      "https://0bin.ch",
+      "https://p.bittenbyt.es",
       "https://zbin.io",
-      "https://anonpaste.org",
-      "https://privatebin.lol",
       "https://paste.plus",
-      "https://p.bittenbyt.es"
+      "https://privatebin.qualityaustria.com"
     ],
     "tor": [],
     "i2p": [],
