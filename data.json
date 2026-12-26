@@ -27,7 +27,6 @@
   "piped": {
     "clearnet": [
       "https://adminforge.de",
-      "https://piped.ducks.party",
       "https://piped.private.coffee"
     ],
     "tor": [],
@@ -198,11 +197,10 @@
   },
   "redlib": {
     "clearnet": [
-      "https://redlib.r4fo.com",
+      "https://redlib.catsarch.com",
       "https://redlib.cow.rip",
       "https://redlib.nadeko.net",
       "https://redlib.privadency.com",
-      "https://redlib.tiekoetter.com",
       "https://redlib.hbubli.cc",
       "https://redlib.utilibre.org"
     ],
@@ -640,29 +638,29 @@
   },
   "privateBin": {
     "clearnet": [
-      "https://paste.dunkelheit.org",
-      "https://enjoys.rocks",
+      "https://0bin.ch",
       "https://paste.plus",
-      "https://paste.helkor.eu",
-      "https://privatebin.lol",
+      "https://p.bittenbyt.es",
+      "https://paste.encrypt.co.il",
+      "https://paste.coalserver.de",
+      "https://paste.cracktek.eu",
+      "https://bonus01.hwb0307.com",
       "https://zbin.io",
       "https://paste.utilibre.org",
-      "https://paste.encrypt.co.il",
-      "https://privatebin.net",
-      "https://paste.coalserver.de",
-      "https://privatebin.unige.ch",
-      "https://anonpaste.org",
-      "https://paste.skynetcloud.site",
-      "https://privatebin.qualityaustria.com",
-      "https://paste.cracktek.eu",
-      "https://privatebin.oxidizer.de",
+      "https://paste.helkor.eu",
+      "https://paste.dunkelheit.org",
       "https://paste.webevolutions.ch",
       "https://encryp.ch/note",
-      "https://privatebin.wildberries.ru",
-      "https://bonus01.hwb0307.com",
-      "https://lukisko.eu/privbin",
+      "https://privatebin.unige.ch",
       "https://privatebin.cc",
-      "https://p.bittenbyt.es"
+      "https://privatebin.mupim.ar",
+      "https://privatebin.net",
+      "https://privatebin.oxidizer.de",
+      "https://lukisko.eu/privbin",
+      "https://anonpaste.org",
+      "https://enjoys.rocks",
+      "https://privatebin.wildberries.ru",
+      "https://privatebin.qualityaustria.com"
     ],
     "tor": [],
     "i2p": [],
