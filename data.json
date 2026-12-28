@@ -27,6 +27,7 @@
   "piped": {
     "clearnet": [
       "https://adminforge.de",
+      "https://piped.ducks.party",
       "https://piped.private.coffee"
     ],
     "tor": [],
@@ -198,6 +199,7 @@
   "redlib": {
     "clearnet": [
       "https://redlib.catsarch.com",
+      "https://redlib.r4fo.com",
       "https://redlib.cow.rip",
       "https://redlib.nadeko.net",
       "https://redlib.privadency.com",
@@ -616,7 +618,8 @@
       "https://binternet.canine.tools",
       "https://binternet.privadency.com",
       "https://binternet.utilibre.org",
-      "https://binternet.notbig.business"
+      "https://binternet.notbig.business",
+      "https://binternet.sudobaka.dev"
     ],
     "tor": [
       "http://binternet.nadeko24jhlqccyfnmvynwkojcfzmub53m74y5b7l5e6hn55jlml4pqd.onion",
@@ -638,30 +641,29 @@
   },
   "privateBin": {
     "clearnet": [
-      "https://privatebin.qualityaustria.com",
-      "https://privatebin.wildberries.ru",
-      "https://paste.dunkelheit.org",
-      "https://privatebin.net",
-      "https://0bin.ch",
-      "https://enjoys.rocks",
-      "https://paste.plus",
       "https://privatebin.unige.ch",
-      "https://paste.skynetcloud.site",
+      "https://privatebin.wildberries.ru",
+      "https://privatebin.mupim.ar",
+      "https://enjoys.rocks",
+      "https://privatebin.cc",
+      "https://paste.encrypt.co.il",
+      "https://0bin.ch",
+      "https://lukisko.eu/privbin",
+      "https://paste.dunkelheit.org",
       "https://paste.coalserver.de",
-      "https://zbin.io",
-      "https://paste.utilibre.org",
+      "https://privatebin.qualityaustria.com",
       "https://anonpaste.org",
+      "https://privatebin.net",
       "https://privatebin.lol",
       "https://paste.webevolutions.ch",
       "https://paste.cracktek.eu",
       "https://p.bittenbyt.es",
       "https://bonus01.hwb0307.com",
-      "https://paste.encrypt.co.il",
-      "https://privatebin.cc",
-      "https://encryp.ch/note",
-      "https://lukisko.eu/privbin",
-      "https://privatebin.mupim.ar",
-      "https://paste.helkor.eu"
+      "https://paste.plus",
+      "https://paste.helkor.eu",
+      "https://zbin.io",
+      "https://paste.utilibre.org",
+      "https://paste.skynetcloud.site"
     ],
     "tor": [],
     "i2p": [],
