@@ -642,29 +642,31 @@
   },
   "privateBin": {
     "clearnet": [
-      "https://privatebin.net",
-      "https://paste.webevolutions.ch",
-      "https://lukisko.eu/privbin",
-      "https://privatebin.cc",
-      "https://privatebin.qualityaustria.com",
       "https://paste.skynetcloud.site",
-      "https://privatebin.wildberries.ru",
-      "https://zbin.io",
-      "https://enjoys.rocks",
-      "https://paste.plus",
-      "https://paste.utilibre.org",
-      "https://0bin.ch",
-      "https://paste.cracktek.eu",
-      "https://p.bittenbyt.es",
-      "https://bonus01.hwb0307.com",
-      "https://privatebin.lol",
-      "https://paste.dunkelheit.org",
-      "https://anonpaste.org",
-      "https://encryp.ch/note",
+      "https://paste.coalserver.de",
       "https://privatebin.unige.ch",
       "https://paste.encrypt.co.il",
+      "https://paste.utilibre.org",
+      "https://encryp.ch/note",
+      "https://privatebin.mupim.ar",
+      "https://privatebin.net",
+      "https://0bin.ch",
+      "https://paste.plus",
+      "https://paste.cracktek.eu",
+      "https://privatebin.lol",
+      "https://bonus01.hwb0307.com",
+      "https://lukisko.eu/privbin",
+      "https://anonpaste.org",
+      "https://zbin.io",
+      "https://privatebin.cc",
+      "https://paste.webevolutions.ch",
+      "https://privatebin.oxidizer.de",
       "https://paste.helkor.eu",
-      "https://paste.coalserver.de"
+      "https://privatebin.wildberries.ru",
+      "https://paste.dunkelheit.org",
+      "https://p.bittenbyt.es",
+      "https://enjoys.rocks",
+      "https://privatebin.qualityaustria.com"
     ],
     "tor": [],
     "i2p": [],
@@ -1037,10 +1039,12 @@
       "https://tenor.fsky.io",
       "https://tenor.nadeko.net",
       "https://mezzo.libre.tw",
-      "https://mezzo.notbig.business"
+      "https://mezzo.notbig.business",
+      "https://gif.nologs.lol"
     ],
     "tor": [
-      "http://tenorxfrvzsgjde6k3f64jen7fqr5mouk7qr7c3tptab5b5ohnwpniyd.onion"
+      "http://tenorxfrvzsgjde6k3f64jen7fqr5mouk7qr7c3tptab5b5ohnwpniyd.onion",
+      "http://gif.66hax2dyhoq3wjkz3gcxeesngclsyjuwu3rxnyjrvbdu27gy2hvxpdqd.onion"
     ],
     "i2p": [],
     "loki": []
@@ -1085,7 +1089,8 @@
       "https://4g.opnxng.com",
       "https://s.307200.xyz",
       "https://4get.privadency.com",
-      "https://4get.eloy.ar"
+      "https://4get.eloy.ar",
+      "https://4get.nologs.lol"
     ],
     "tor": [],
     "i2p": [],
