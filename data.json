@@ -1,15 +1,11 @@
 {
   "invidious": {
     "clearnet": [
-      "https://inv.nadeko.net",
       "https://invidious.nerdvpn.de",
       "https://yt.chocolatemoo53.com",
-      "https://invidious.tiekoetter.com",
-      "https://inv-ygg.nadeko.net",
-      "https://inv.nadeko.ygg"
+      "https://invidious.tiekoetter.com"
     ],
     "tor": [
-      "http://inv.nadekonw7plitnjuawu6ytjsl7jlglk2t6pyq6eftptmiv3dvqndwvyd.onion",
       "http://nerdvpneaggggfdiurknszkbmhvjndks5z5k3g5yp4nhphflh3n3boad.onion"
     ],
     "i2p": [
@@ -330,6 +326,7 @@
     "clearnet": [
       "https://anonsearch.win",
       "https://baresearch.org",
+      "https://boymoder.org",
       "https://failsearx.culturanerd.it",
       "https://find.xenorio.xyz",
       "https://grep.vim.wtf",
@@ -349,7 +346,6 @@
       "https://search.ethibox.fr",
       "https://search.femboy.ad",
       "https://search.hbubli.cc",
-      "https://search.im-in.space",
       "https://search.incyberia.net",
       "https://search.inetol.net",
       "https://search.jeremyh.xyz",
@@ -641,29 +637,29 @@
   },
   "privateBin": {
     "clearnet": [
-      "https://privatebin.mupim.ar",
-      "https://enjoys.rocks",
-      "https://paste.coalserver.de",
-      "https://privatebin.unige.ch",
-      "https://paste.plus",
-      "https://privatebin.oxidizer.de",
-      "https://zbin.io",
-      "https://privatebin.lol",
-      "https://privatebin.net",
-      "https://encryp.ch/note",
-      "https://0bin.ch",
-      "https://anonpaste.org",
-      "https://paste.encrypt.co.il",
-      "https://privatebin.qualityaustria.com",
-      "https://p.bittenbyt.es",
-      "https://paste.helkor.eu",
-      "https://lukisko.eu/privbin",
-      "https://bonus01.hwb0307.com",
-      "https://privatebin.cc",
-      "https://privatebin.wildberries.ru",
-      "https://paste.webevolutions.ch",
       "https://paste.cracktek.eu",
       "https://paste.utilibre.org",
+      "https://paste.webevolutions.ch",
+      "https://lukisko.eu/privbin",
+      "https://paste.coalserver.de",
+      "https://privatebin.cc",
+      "https://privatebin.qualityaustria.com",
+      "https://anonpaste.org",
+      "https://p.bittenbyt.es",
+      "https://paste.helkor.eu",
+      "https://privatebin.oxidizer.de",
+      "https://paste.plus",
+      "https://paste.skynetcloud.site",
+      "https://enjoys.rocks",
+      "https://privatebin.net",
+      "https://zbin.io",
+      "https://privatebin.wildberries.ru",
+      "https://paste.encrypt.co.il",
+      "https://bonus01.hwb0307.com",
+      "https://0bin.ch",
+      "https://privatebin.unige.ch",
+      "https://encryp.ch/note",
+      "https://privatebin.lol",
       "https://paste.dunkelheit.org"
     ],
     "tor": [],
